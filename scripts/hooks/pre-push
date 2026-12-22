@@ -1,0 +1,4 @@
+#!/bin/sh
+# push 전 환경 점검. 실패하면 push를 차단한다.
+PS="powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check_env.ps1"
+exec $PS
