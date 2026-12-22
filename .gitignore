@@ -1,7 +1,20 @@
-# ===== 데이터 (Git에 올리지 않음) =====
+# ===== 데이터/실험 산출물 (Git에 올리지 않음) =====
 data/**
 !data/**/
 !data/**/.gitkeep
+runs/**
+weights/**
+outputs/**
+!outputs/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.mp4
+
+# Unity 산출물
+unity/**/Library/
+unity/**/Temp/
+unity/**/Logs/
 
 # ===== 환경/비밀 =====
 .env

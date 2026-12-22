@@ -8,6 +8,10 @@ $ErrorActionPreference = "Stop"
 $Root = Split-Path -Parent $PSScriptRoot
 Set-Location $Root
 
+if ($env:MYPROJECT_PYTHON -and $PythonCmd -eq "python") {
+    $PythonCmd = $env:MYPROJECT_PYTHON
+}
+
 Write-Host "==> Python 버전 확인" -ForegroundColor Cyan
 $ver = & $PythonCmd -c "import sys; print('%d.%d' % sys.version_info[:2])"
 if ([version]$ver -lt [version]"3.10") { throw "Python 3.10 이상이 필요합니다 (현재 $ver)" }
