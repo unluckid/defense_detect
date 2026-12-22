@@ -1,0 +1,6 @@
+# 실제 GitHub 사용자명 또는 팀명으로 교체하세요.
+# main 병합 권한은 저장소 관리자 1~2명에게만 부여하는 것을 권장합니다.
+
+/pyproject.toml @repo-lead
+/scripts/ @repo-lead
+/docs/ @repo-lead
